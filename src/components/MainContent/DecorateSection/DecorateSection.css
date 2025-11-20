@@ -1,0 +1,63 @@
+/* Section background and spacing */
+.decorate-section {
+    background-color: #f8f9fa; /* हल्का ग्रे */
+    padding: 60px 0;
+  }
+  
+  /* Headings */
+  .decorate-section h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  
+  .decorate-section h2 em {
+    color: #198754; /* Bootstrap success color */
+    font-style: normal;
+  }
+  
+  /* Paragraph text */
+  .decorate-section p {
+    font-size: 1rem;
+    color: #6c757d; /* muted text */
+    margin-bottom: 30px;
+  }
+  
+  /* Feature items */
+  .decorate-section .feature-item {
+    display: flex;
+    align-items: start;
+    margin-bottom: 20px;
+  }
+  
+  .decorate-section .feature-item h5 {
+    margin-bottom: 4px;
+    font-weight: 600;
+  }
+  
+  .decorate-section .feature-item small {
+    font-size: 0.9rem;
+    color: #6c757d;
+  }
+  
+  /* Image styling */
+  .decorate-section img {
+    max-height: 400px;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+  }
+  
+  .decorate-section img:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .decorate-section {
+      text-align: center;
+    }
+    .decorate-section img {
+      margin-top: 20px;
+    }
+  }
+  

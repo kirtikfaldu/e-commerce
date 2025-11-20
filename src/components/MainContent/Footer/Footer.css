@@ -1,0 +1,62 @@
+footer {
+    font-size: 14px;
+  }
+  
+  footer h5 {
+    font-weight: bold;
+  }
+  
+  footer ul li {
+    cursor: pointer;
+    margin-bottom: 5px;
+  }
+  
+  footer ul li:hover {
+    text-decoration: underline;
+  }
+  
+  .payment-icons img {
+    border-radius: 4px;
+    background-color: white;
+    padding: 3px;
+  }
+  .footer-green {
+    background-color: #006400; /* Dark green */
+  }
+  .custom-input {
+    height: 45px; /* Height set */
+    border: 2px solid #0f5132; /* Green border */
+    border-radius: 8px; /* Corner round */
+    padding: 0 12px; /* Left-right padding */
+    font-size: 14px;
+
+  }
+  .social-icons svg {
+  border: 2px solid white; /* Border color white */
+  border-radius: 50%; /* Circle */
+  padding: 8px; /* Space inside circle */
+  width: 40px; /* Icon container width */
+  height: 40px; /* Icon container height */
+  
+}
+
+.social-icons svg:hover {
+  background: white;
+  color: green; /* Hover pe icon color change */
+}
+.col-md-3 {
+  flex: 0 0 auto;
+  width: 25%;
+  position: relative;
+}
+.line::after{
+content: '';
+background-color: white;
+min-height: 3px;
+width: 100%;
+color: white;
+position: absolute;
+top: 90px;
+}
+
+  

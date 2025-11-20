@@ -1,0 +1,115 @@
+/* Banner */
+.bg-light.py-5.text-center {
+    background: linear-gradient(135deg, #d1e7dd, #f8f9fa);
+    color: #155724;
+    border-bottom: 2px solid #c3e6cb;
+  }
+  .bg-light.py-5.text-center h1 {
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  .bg-light.py-5.text-center p a {
+    text-decoration: none;
+    color: #198754;
+    font-weight: 500;
+  }
+  .bg-light.py-5.text-center p a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Sidebar */
+  .list-group-item {
+    border: none;
+    padding: 0.7rem 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+  }
+  .list-group-item:hover {
+    background-color: #e9f7ef;
+    color: #198754;
+    font-weight: 500;
+  }
+  h5 {
+    margin-bottom: 1rem;
+    font-weight: 600;
+    border-left: 4px solid #198754;
+    padding-left: 8px;
+  }
+  
+  /* Recent posts */
+  .d-flex.mb-3 img {
+    border-radius: 6px;
+    object-fit: cover;
+  }
+  .d-flex.mb-3 a {
+    color: #198754;
+    font-weight: 500;
+    text-decoration: none;
+  }
+  .d-flex.mb-3 a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Blog cards */
+  .card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  }
+  .card-img-top {
+    height: 400px;
+    object-fit: cover;
+  }
+  .card-body {
+    padding: 1rem 1.2rem;
+  }
+  .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+  }
+  .card .btn {
+    border-radius: 20px;
+    padding: 0.3rem 1rem;
+  }
+  
+  /* Tags */
+  .badge {
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+  }
+  .badge:hover {
+    background-color: #198754 !important;
+  }
+  
+  /* Footer */
+  footer {
+    background: #f8f9fa !important;
+  }
+  footer h6 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+  footer a {
+    color: #6c757d;
+    text-decoration: none;
+  }
+  footer a:hover {
+    color: #198754;
+  }
+  footer .bi {
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #198754;
+    transition: transform 0.2s ease-in-out;
+  }
+  footer .bi:hover {
+    transform: scale(1.2);
+  }
+  

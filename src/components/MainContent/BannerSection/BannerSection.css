@@ -1,0 +1,18 @@
+.hero-section h2 {
+    font-weight: bold;
+  }
+  
+  .hero-section p {
+    color: #555;
+  }
+  
+  .features h6 {
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  
+  .features p {
+    font-size: 14px;
+    color: #777;
+  }
+  

@@ -1,0 +1,10 @@
+.newsletter-section {
+    background: linear-gradient(to right, #e0e0e0, #f8f9fa);
+    padding-top: 50px;  /* upar se */
+    padding-bottom: 50px; /* niche se */
+  }
+  
+  .newsletter-input {
+    max-width: 350px;
+    border-radius: 0;
+  }

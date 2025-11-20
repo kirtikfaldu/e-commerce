@@ -1,0 +1,18 @@
+.bwp-header-campar {
+    position: relative;
+    display: block;
+  }
+  
+  .marquee_text_content {
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .close-campbar {
+    cursor: pointer;
+    font-size: 20px;
+    padding: 0 10px;
+  }
+  

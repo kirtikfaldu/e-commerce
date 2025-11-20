@@ -1,0 +1,39 @@
+/* HeroSection.css */
+
+/* Section background */
+.hero-section {
+    background-color: #f8f9f6; /* light cream shade */
+  }
+  
+  /* Heading styles */
+  .hero-section h2 {
+    font-size: 2.5rem;
+    font-weight: 500;
+    color: #2d3e35; /* deep green shade */
+  }
+  
+  .hero-section h2 em {
+    font-style: italic;
+    color: #3c5647; /* darker green */
+  }
+  
+  /* Paragraph styles */
+  .hero-section p {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+  
+  /* Button styles */
+  .hero-section .btn-dark {
+    background-color: #183420;
+    border-color: #183420;
+    padding: 10px 25px;
+    font-size: 0.95rem;
+  }
+  
+  /* Image styling */
+  .hero-section img {
+    border-radius: 8px;
+  }
+  
+  

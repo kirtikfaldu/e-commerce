@@ -1,0 +1,39 @@
+body {
+    background-color: #f4f6f8;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .card {
+    border: none;
+    border-radius: 10px;
+  }
+  
+  .card .form-label {
+    font-weight: 500;
+  }
+  
+  .card .form-control {
+    border-radius: 6px;
+  }
+  
+  .card .btn-success {
+    background-color: #5c6ac4;
+    border-color: #5c6ac4;
+  }
+  
+  .card .btn-success:hover {
+    background-color: #4048b4;
+    border-color: #4048b4;
+  }
+  
+  a {
+    color: #5c6ac4;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
